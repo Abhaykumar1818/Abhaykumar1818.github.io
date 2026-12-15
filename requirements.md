@@ -22,7 +22,15 @@ Create Abhay Kumar's responsive academic e-portfolio for a university assessment
 - Project modules: Home, Find Jobs (Worker), Hire Workers (Employer), Hired List, Model Performance, and Dataset.
 - Abhay's contribution: problem statement; research into E-Shram and PLFS; project-report text; limitations and future-scope sections.
 - Team contributions: Kartik Pathak (team lead): ML-model training, TF-IDF and recommendation logic, GitHub/Streamlit deployment; `train_models.py`, recommendation section of `app.py`, `model.pkl`. Kamal Singh: dataset design/generation, features, label rules and noise; `make_data.py`, `workers.csv`, `jobs.csv`, `employers.csv`, `pairs.csv`. Deepak Kumar: model comparisons and metrics (accuracy, precision, recall, F1), confusion matrix, model selection and testing; `model_results.csv`, Model Performance page. Vaibhav Vashishth: PPT, A3 poster, e-portfolio, screenshots, demo flow.
-- Do not claim Abhay trained or deployed the model, report numeric metrics not supplied, or invent a live project link. Clearly credit this as team work while centering Abhay's stated contribution.
+- Live Streamlit demo URL supplied by Abhay: `https://eshram-connect.streamlit.app/`. Do not claim Abhay trained or deployed the model or invent additional performance metrics. Clearly credit team work while centering Abhay's stated contribution.
+
+## Additional project, research, and internship details
+
+- First-semester hardware project: Automatic Water Dispenser, presented at CREOVATE 2K25 Project Expo, Manav Rachna University. The peer portfolio describes a container sensor switching an Arduino Uno-controlled relay/pump on while a container is present, then stopping flow when removed. Source: `https://kamal00singh.github.io/eportfolio/`.
+- Group research paper: “Comparing LIME and SHAP for Diabetes Classification” lists Abhay Kumar as a co-author. It compares Logistic Regression, Random Forest, and XGBoost on the Pima Indians Diabetes dataset (768 records, 8 predictors), then explains XGBoost with LIME and SHAP. The paper reports XGBoost test accuracy of 76.62% and Spearman rank correlation ρ = 0.9762 between feature rankings. Abhay's stated contribution was finding the dataset used in the paper. Source: `https://kamal00singh.github.io/eportfolio/Diabetes-XAI.pdf`.
+- DBMS mini-project: Library Management System using MySQL. It links books, authors, categories, and students, and tracks issue/return records. Abhay says he found/organized the dataset and executed the database work; do not imply a public repository exists.
+- Social internship: 15 days in June at Loria Pragatisheel Research and Development Foundation. The Drive certificate was visually checked: it is a Certificate of Appreciation for volunteer participation for 15 days, with no legible date/year. Keep “June” as user-supplied and do not infer a year. Link the original PDF from the experience card.
+- Visual update: add a bespoke, restrained electric-blue lightning/energy effect around the hero portrait, distinct from the supplied reference site, and honor `prefers-reduced-motion`.
 
 ## Education
 
@@ -58,7 +66,7 @@ Show supplied activities with role and date/location only where provided. Do not
 - Became a coordinator in the Green Warriors vertical at the O.P. Bhalla Foundation in third semester; joining letter exists but was not attached.
 - Health Camp: participation, 12 Sep 2026, MRRIRS, Gurugram, Sector 46. Specific event role not supplied.
 - Blood donation camp: coordinated, 16 Sep 2026, Manav Rachna University campus; Abhay also donated blood.
-- 15-day social internship at Loria Pragatisheel Research and Development Foundation; date not supplied.
+- 15-day social internship at Loria Pragatisheel Research and Development Foundation; Abhay supplied June as the month, but not a year. The Drive certificate confirms volunteer participation for 15 days and contains no legible date/year.
 
 ## Credentials
 
@@ -68,7 +76,7 @@ Show supplied activities with role and date/location only where provided. Do not
 
 ## Visual and functional requirements
 
-- User requested a black + electric-blue appearance; follow the Electric Signal system documented in `architecture.md`.
+- User requested a black + electric-blue appearance; follow the Electric Signal system documented in `architecture.md`, with a restrained, original lightning accent and reduced-motion support.
 - Make E-Shram Connect the dominant project/case-study section.
 - Mobile-responsive navigation; accessible headings/focus states; respect reduced-motion preference.
 - Contact links use the supplied email/LinkedIn/GitHub.
